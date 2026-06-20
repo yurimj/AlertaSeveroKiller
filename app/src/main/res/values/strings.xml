@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alerta Severo Killer</string>
+    <string name="notification_channel_name">Lembrete pós-reinício</string>
+    <string name="notification_title">Verificar alerta severo</string>
+    <string name="notification_text">Toque para abrir os alertas de emergência sem fio.</string>
+    <string name="notification_long_text">Depois do reinício, confira se o alerta severo foi reativado.</string>
+    <string name="settings_not_found">Não consegui abrir essa tela neste aparelho.</string>
+</resources>
